@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<style>
+
+    body {
+        background-color: rgb(102, 180, 204);
+    }
+
+    .block_content {
+        padding: 50px 20px;
+        margin-top: 8vh;
+        background-color: rgb(255, 228, 196);
+        box-shadow: 0px 0px 5px 2px rgba(0, 0, 0, 0.2);
+        width: 80vw;
+        height: max-content;
+        border-radius: 10px;
+        font-family: Arial, Helvetica, sans-serif;
+        align-self: center;
+        justify-self: center;
+    }
+
+    .small_block {
+        width: 60vw;
+        height: max-content;
+        margin-top: 50px;
+        padding: 10px;
+    }
+
+    .color_dif {
+        background-color: rgb(224, 192, 153);
+    }
+
+    .title {
+        font-size: 50px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .subtitle {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 8px
+    }
+
+    .error {
+        background-color: rgb(204, 50, 50);
+        width: max-content
+    }
+
+    .error_text {
+        font-size: 25px;
+        font-weight: bold;
+        justify-self: center;
+    }
+
+    input {
+        border: 0;
+        border-radius: 3px;
+        box-shadow: 0px 0px 5px 1.5px rgba(0, 0, 0, 0.2);
+        width: 100%;
+        height: max-content;
+        font-size: 15px;
+    }
+
+    button {
+        border: 3px solid black;
+        border-radius: 10px;
+        justify-self: center;
+        align-self: center;
+        display: block;
+        width: max-content;
+    }
+
+    .button_width {
+        width: max-content;
+    }
+
+</style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login session</title>
+</head>
+<body>
+    <div class="block_content">
+        <div class="title">Please insert your login.</div>
+        <div class="block_content color_dif small_block">
+            <div class="subtitle">Escreve o nome de usuário:</div>
+            <input name="name" placeholder="Exemplo: Ohio_simoide">
+        </div>
+        <div class="block_content color_dif small_block">
+            <div class="subtitle">Escreve a password:</div>
+            <input name="password" placeholder="Exemplo: 12345678">
+        </div>
+        <button class="color_dif small_block subtitle button_width">Login!!!</button>
+        {% if not connecting %}
+            <div class="block_content color_dif small_block error">
+                <div class="error_text">Essa conta não existe!</div>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>
