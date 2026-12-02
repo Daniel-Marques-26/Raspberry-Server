@@ -4,7 +4,7 @@ import random
 
 app = Flask(__name__)
 
-led = LED(19)
+led = LED(18)
 
 lista_curiosidades = [
     "Eu gosto de pão.",
