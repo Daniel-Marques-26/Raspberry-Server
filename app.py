@@ -27,7 +27,7 @@ def index():
     else:
         led_status = "Off"
     return render_template("index.html",
-                           user=seesion.get("login"),
+                           user=session.get("login"),
                            led_status=led_status,
                            visitas=visitas,
                            curiosidade=curiosidade)
